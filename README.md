@@ -26,6 +26,7 @@ validation/
   09_band_adapted_ordinal_delay_validation.ipynb
   11_duration_sex_confounder_validation.ipynb
   12_feature_duplicate_count_fdr_stability_auc_audit.ipynb
+  16_deduplicated_EEG_models_MMSE_associations_validation.ipynb
 
 reporting/
   13_publication_figure_consistency_repairs.ipynb
